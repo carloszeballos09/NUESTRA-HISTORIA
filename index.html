@@ -5,8 +5,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nuestra historia | Carlos y Liz</title>
+
 <style>
 *{box-sizing:border-box}
+
 body{
  margin:0;
  background:#fff5f0;
@@ -14,31 +16,37 @@ body{
  font-family:Georgia,serif;
  text-align:center;
 }
+
 header{
  min-height:100vh;
+ min-height:100dvh;
  display:flex;
  flex-direction:column;
  justify-content:flex-end;
  align-items:center;
  padding:25px 25px 60px;
  background:
-linear-gradient(rgba(0,0,0,0.30),rgba(0,0,0,0.55)),
-url("Screenshot_2026-12-10-11-01-05-958_com.miui.gallery-edit.jpg");
-background-size:cover;
-background-position:25% center;
-background-repeat:no-repeat;
+ linear-gradient(rgba(0,0,0,0.30),rgba(0,0,0,0.55)),
+ url("Screenshot_2026-12-10-11-01-05-958_com.miui.gallery-edit.jpg");
+ background-size:cover;
+ background-position:25% center;
+ background-repeat:no-repeat;
  color:white;
 }
+
 h1{font-size:36px;margin:15px 0}
 h2{font-size:26px}
 p{line-height:1.8;font-size:16px}
+
 .heart{
-font-size:30px;
+ font-size:30px;
  animation:latido 1.5s infinite;
 }
+
 @keyframes latido{
  50%{transform:scale(1.2)}
 }
+
 button{
  background:#a94e65;
  color:white;
@@ -48,11 +56,13 @@ button{
  font-size:16px;
  cursor:pointer;
 }
+
 section{
  padding:50px 22px;
  max-width:800px;
  margin:auto;
 }
+
 .card{
  background:white;
  padding:25px;
@@ -60,129 +70,192 @@ section{
  margin:25px 0;
  box-shadow:0 8px 30px #00000012;
 }
+
 img{
  width:100%;
  border-radius:15px;
  margin:8px 0;
 }
+
 .fecha{
  letter-spacing:4px;
  font-size:14px;
 }
+
 footer{
  background:#421b2c;
  color:white;
  padding:35px;
 }
-html{scroll-behavior:smooth}
-body.inicio #historia,
-body.inicio footer{display:none}
-body.inicio header{min-height:100dvh;box-sizing:border-box}
-body:not(.inicio) header{display:none}
+
+.carrusel{
+ display:flex;
+ overflow-x:auto;
+ gap:12px;
+ scroll-snap-type:x mandatory;
+}
+
+.carrusel img{
+ flex:0 0 100%;
+ height:320px;
+ object-fit:contain;
+ scroll-snap-align:center;
+}
+
+.indicacion{
+ font-size:13px;
+ color:#a94e65;
+}
+
+[hidden]{
+ display:none!important;
+}
+
+#contenido{
+ animation:aparecer 1.2s ease;
+}
+
+@keyframes aparecer{
+ from{opacity:0}
+ to{opacity:1}
+}
+
 </style>
 </head>
-<body class="inicio">
 
-<header>
+<body>
+
+<audio id="musica" loop preload="auto">
+<source src="JACHA%20MALLKU%20-%20Morenda%20del%20amor%20%28Letra%29.mp3" type="audio/mpeg">
+</audio>
+
+<header id="portada">
+
 <div class="heart">❤️</div>
-<div class="fecha">09.12.2023 — 09.12.2026</div>
+
+<div class="fecha">
+09.12.2023 — 09.12.2026
+</div>
+
 <h1>Nuestra historia</h1>
-<h2>Carlos & Liz</h2>
+
+<h2>Carlos &amp; Liz</h2>
+
 <p>Tres años, mil recuerdos<br>
 y una historia por continuar.</p>
+
 <button id="entrar" type="button">
 Descubre nuestra historia ♡
 </button>
+
 </header>
 
+<main id="contenido" hidden>
+
 <section id="historia">
+
 <h2>Los capítulos de nuestro amor</h2>
 
 <div class="card">
+
 <h2>01 — El comienzo</h2>
+
 <p>Todo comenzó sin imaginar cuántos recuerdos
 llegaríamos a construir juntos.</p>
-<div style="display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory;">
 
-<img src="Screenshot_2026-12-10-12-08-52-601_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<div class="carrusel">
 
-<img src="Screenshot_2026-12-10-12-09-31-005_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-08-52-601_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-10-08-194_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-09-31-005_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-10-22-091_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-10-08-194_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-10-51-341_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-10-22-091_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-12-56-835_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-10-51-341_com.google.android.apps.photos-edit.jpg">
+
+<img src="Screenshot_2026-12-10-12-12-56-835_com.google.android.apps.photos-edit.jpg">
 
 </div>
-<p style="font-size:13px;color:#a94e65;">
+
+<p class="indicacion">
 ← Desliza para revivir nuestros recuerdos →
 </p>
+
 </div>
 
 <div class="card">
+
 <h2>02 — Nuestras aventuras</h2>
+
 <p>Entre viajes, paisajes, risas y miradas,
 descubrimos que lo más bonito del destino
 era compartir el camino.</p>
-<div style="display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory;">
 
-<img src="IMG_20261210_124502.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<div class="carrusel">
 
-<img src="Screenshot_2026-12-10-12-40-59-975_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="IMG_20261210_124502.jpg">
 
-<img src="Screenshot_2026-12-10-12-37-46-489_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-40-59-975_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-44-24-566_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-37-46-489_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-41-27-584_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-44-24-566_com.google.android.apps.photos-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-39-05-302_com.google.android.apps.photos-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-41-27-584_com.google.android.apps.photos-edit.jpg">
+
+<img src="Screenshot_2026-12-10-12-39-05-302_com.google.android.apps.photos-edit.jpg">
 
 </div>
 
-<p style="font-size:13px;color:#a94e65;">
+<p class="indicacion">
 ← Desliza para revivir nuestros recuerdos →
 </p>
+
 </div>
 
 <div class="card">
+
 <h2>03 — Creciendo juntos</h2>
+
 <p>Compartimos nuestras tradiciones,
 nuestras familias, el trabajo y esos pequeños
 momentos que hacen grande nuestra historia.</p>
-<div style="display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory;">
 
-<img src="Screenshot_2026-12-10-12-55-56-263_com.miui.gallery-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<div class="carrusel">
 
-<img src="Screenshot_2026-12-10-12-56-13-717_com.miui.gallery-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-55-56-263_com.miui.gallery-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-56-44-182_com.miui.gallery-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-56-13-717_com.miui.gallery-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-55-30-980_com.miui.gallery-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-56-44-182_com.miui.gallery-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-58-09-723_com.miui.gallery-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-55-30-980_com.miui.gallery-edit.jpg">
 
-<img src="Screenshot_2026-12-10-12-55-06-744_com.miui.gallery-edit.jpg" style="flex:0 0 100%;height:320px;object-fit:contain;scroll-snap-align:center;">
+<img src="Screenshot_2026-12-10-12-58-09-723_com.miui.gallery-edit.jpg">
+
+<img src="Screenshot_2026-12-10-12-55-06-744_com.miui.gallery-edit.jpg">
 
 </div>
 
-<p style="font-size:13px;color:#a94e65;">
+<p class="indicacion">
 ← Desliza para revivir nuestros recuerdos →
 </p>
+
 </div>
 
 <h2>1096 días de nuestra historia</h2>
+
 <p>Y tantos recuerdos que no caben
 en una sola fotografía.</p>
 
-<button onclick="document.getElementById('carta').hidden=false;document.getElementById('carta').scrollIntoView()">
+<button id="abrirCarta" type="button">
 Tengo algo que decirte 💌
 </button>
 
 <div class="card" id="carta" hidden>
+
 <h2>Para ti, mi amor ❤️</h2>
 
 <p>Han pasado tres años desde aquel 9 de diciembre de 2023, y cuánto hemos vivido desde entonces.</p>
@@ -204,7 +277,9 @@ Tengo algo que decirte 💌
 <p>Con todo mi cariño, Carlos.</p>
 
 <p>09.12.2023 — Nuestra historia continúa...</p>
+
 </div>
+
 </section>
 
 <footer>
@@ -212,23 +287,39 @@ Nuestra historia ♡<br><br>
 2023 — 2026
 </footer>
 
-<audio id="musica" loop preload="auto">
-  <source src="JACHA MALLKU - Morenda del amor (Letra).mp3" type="audio/mpeg">
-</audio>
+</main>
 
 <script>
-document.getElementById("entrar").addEventListener("click", function() {
-  document.body.classList.remove("inicio");
-  window.scrollTo(0, 0);
 
-  const musica = document.getElementById("musica");
-  musica.volume = 1;
-  musica.muted = false;
+const musica = document.getElementById("musica");
 
-  musica.play().catch(function(error) {
-    alert("Error de audio: " + error.message);
-  });
+document.getElementById("entrar").addEventListener("click", function(){
+
+ document.getElementById("portada").hidden = true;
+
+ document.getElementById("contenido").hidden = false;
+
+ window.scrollTo(0,0);
+
+ musica.volume = 1;
+ musica.muted = false;
+
+ musica.play().catch(function(error){
+  alert("Error de música: " + error.message);
+ });
+
 });
+
+document.getElementById("abrirCarta").addEventListener("click", function(){
+
+ document.getElementById("carta").hidden = false;
+
+ document.getElementById("carta").scrollIntoView({
+  behavior:"smooth"
+ });
+
+});
+
 </script>
 
 </body>
