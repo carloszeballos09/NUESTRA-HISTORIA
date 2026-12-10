@@ -75,9 +75,13 @@ footer{
  padding:35px;
 }
 html{scroll-behavior:smooth}
+body.inicio #historia,
+body.inicio footer{display:none}
+body.inicio header{min-height:100dvh;box-sizing:border-box}
+body:not(.inicio) header{display:none}
 </style>
 </head>
-<body>
+<body class="inicio">
 
 <header>
 <div class="heart">❤️</div>
