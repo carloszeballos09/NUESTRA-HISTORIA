@@ -90,7 +90,7 @@ body:not(.inicio) header{display:none}
 <h2>Carlos & Liz</h2>
 <p>Tres años, mil recuerdos<br>
 y una historia por continuar.</p>
-<button onclick="document.getElementById('musica').play().catch(console.error);document.getElementById('historia').scrollIntoView()">
+<button onclick="document.body.classList.remove('inicio');window.scrollTo(0,0);document.getElementById('musica').play().catch(e=>alert(e.message));">
 Descubre nuestra historia ♡
 </button>
 </header>
