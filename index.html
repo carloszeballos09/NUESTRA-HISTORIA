@@ -212,6 +212,24 @@ Nuestra historia ♡<br><br>
 2023 — 2026
 </footer>
 
-<div style="text-align:center;padding:25px;">
+<audio id="musica" loop preload="auto">
+  <source src="JACHA MALLKU - Morenda del amor (Letra).mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.getElementById("entrar").addEventListener("click", function() {
+  document.body.classList.remove("inicio");
+  window.scrollTo(0, 0);
+
+  const musica = document.getElementById("musica");
+  musica.volume = 1;
+  musica.muted = false;
+
+  musica.play().catch(function(error) {
+    alert("Error de audio: " + error.message);
+  });
+});
+</script>
+
 </body>
 </html>
