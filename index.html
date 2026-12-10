@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuestra historia | Carlos y Liz</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#fff5f0;
+ color:#57343b;
+ font-family:Georgia,serif;
+ text-align:center;
+}
+header{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ padding:25px;
+ background:linear-gradient(145deg,#421b2c,#a94e65);
+ color:white;
+}
+h1{font-size:48px;margin:15px 0}
+h2{font-size:30px}
+p{line-height:1.8;font-size:18px}
+.heart{
+ font-size:65px;
+ animation:latido 1.5s infinite;
+}
+@keyframes latido{
+ 50%{transform:scale(1.2)}
+}
+button{
+ background:#a94e65;
+ color:white;
+ border:1px solid white;
+ padding:15px 28px;
+ border-radius:30px;
+ font-size:16px;
+ cursor:pointer;
+}
+section{
+ padding:50px 22px;
+ max-width:800px;
+ margin:auto;
+}
+.card{
+ background:white;
+ padding:25px;
+ border-radius:20px;
+ margin:25px 0;
+ box-shadow:0 8px 30px #00000012;
+}
+img{
+ width:100%;
+ border-radius:15px;
+ margin:8px 0;
+}
+.fecha{
+ letter-spacing:4px;
+ font-size:14px;
+}
+footer{
+ background:#421b2c;
+ color:white;
+ padding:35px;
+}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+
+<header>
+<div class="heart">❤️</div>
+<div class="fecha">09.12.2023 — 09.12.2026</div>
+<h1>Nuestra historia</h1>
+<h2>Carlos & Liz</h2>
+<p>Tres años, mil recuerdos<br>
+y una historia por continuar.</p>
+<button onclick="document.getElementById('historia').scrollIntoView()">
+Descubre nuestra historia ♡
+</button>
+</header>
+
+<section id="historia">
+<h2>Los capítulos de nuestro amor</h2>
+
+<div class="card">
+<h2>01 — El comienzo</h2>
+<p>Todo comenzó sin imaginar cuántos recuerdos
+llegaríamos a construir juntos.</p>
+<img src="ano1.jpg" alt="Nuestro primer año" onerror="this.style.display='none'">
+</div>
+
+<div class="card">
+<h2>02 — Nuestras aventuras</h2>
+<p>Entre viajes, paisajes, risas y miradas,
+descubrimos que lo más bonito del destino
+era compartir el camino.</p>
+<img src="ano2.jpg" alt="Nuestro segundo año" onerror="this.style.display='none'">
+</div>
+
+<div class="card">
+<h2>03 — Creciendo juntos</h2>
+<p>Compartimos nuestras tradiciones,
+nuestras familias, el trabajo y esos pequeños
+momentos que hacen grande nuestra historia.</p>
+<img src="ano3.jpg" alt="Nuestro tercer año" onerror="this.style.display='none'">
+</div>
+
+<h2>1096 días de nuestra historia</h2>
+<p>Y tantos recuerdos que no caben
+en una sola fotografía.</p>
+
+<button onclick="document.getElementById('carta').hidden=false;document.getElementById('carta').scrollIntoView()">
+Tengo algo que decirte 💌
+</button>
+
+<div class="card" id="carta" hidden>
+<h2>Para ti, Liz</h2>
+<p>Gracias por cada aventura, cada sonrisa,
+cada abrazo y cada momento compartido.</p>
+<p>No hemos tenido una historia perfecta,
+pero hemos tenido una historia nuestra,
+con días buenos, días difíciles y recuerdos
+que siempre tendrán un lugar en mi corazón.</p>
+<p>Que Dios guíe nuestros pasos y que nunca
+nos falten motivos para sonreír juntos.</p>
+<h2>Felices tres años, amor.</h2>
+<p>Con cariño, Carlos. ❤️</p>
+</div>
+</section>
+
+<footer>
+Nuestra historia ♡<br><br>
+2023 — 2026
+</footer>
+
+</body>
+</html>
